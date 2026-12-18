@@ -1,4 +1,4 @@
-"""Download the three cited arXiv PDFs without overwriting existing files."""
+"""Download the four cited arXiv PDFs without overwriting existing files."""
 from pathlib import Path
 from urllib.request import Request, urlopen
 import os
@@ -10,6 +10,7 @@ PAPERS = {
     'YOLO_Redmon_arxiv_1506.02640.pdf': 'https://arxiv.org/pdf/1506.02640',
     'Faster_RCNN_Ren_arxiv_1506.01497.pdf': 'https://arxiv.org/pdf/1506.01497',
     'SAHI_Akyon_arxiv_2202.06934.pdf': 'https://arxiv.org/pdf/2202.06934',
+    'Focal_Loss_Lin_arxiv_1708.02002.pdf': 'https://arxiv.org/pdf/1708.02002',
 }
 
 def build_ssl_context():
