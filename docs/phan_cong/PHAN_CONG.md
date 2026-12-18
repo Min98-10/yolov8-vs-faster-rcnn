@@ -7,7 +7,7 @@ Nhóm 14, Đề tài 1: Phát hiện biển báo giao thông Việt Nam.
 - Đề bài yêu cầu kho GitHub **công khai hoặc mời giảng viên vào**. Nhóm chọn công khai để giảng viên mở link là xem được.
 - Đề bài yêu cầu **không đưa dữ liệu lớn hoặc trọng số mô hình lớn vào kho**. Repo làm việc ban đầu (riêng tư) có khoảng 286 MB trọng số và một thư mục thư viện Python bị đưa lên nhầm. Xóa ở commit mới nhất là chưa đủ vì chúng vẫn nằm trong lịch sử, nên nhóm tạo repo này từ bản đã lọc.
 - Đã lọc khỏi toàn bộ lịch sử: trọng số `.pt`, thư mục thư viện `.tools/`, PDF bài báo, hai video dài, file tạm của Office và tài liệu ôn tập cá nhân.
-- **Lịch sử commit từ 10/11/2026 được giữ lại**, với tác giả, ngày và mô tả như repo ban đầu. Mã commit khác repo ban đầu vì nội dung đã được lọc.
+- Repo này được tạo lại ngày 18/12/2026. **Lịch sử làm việc từ 10/11/2026** và các mã commit bên dưới nằm ở repo https://github.com/Min98-10/yolov8-vs-faster-rcnn-vn-traffic
 - Trọng số để ở [Hugging Face](https://huggingface.co/Min98-100/vn-traffic-sign-weights), dữ liệu gốc ở [Kaggle](https://www.kaggle.com/datasets/phhasian0710/za-traffic-2020).
 
 Danh sách đầy đủ: [LICH_SU_COMMIT.md](LICH_SU_COMMIT.md).

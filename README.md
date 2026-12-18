@@ -1,4 +1,4 @@
-# Phát hiện biển báo giao thông Việt Nam bằng YOLOv8
+# Phát hiện biển báo giao thông Việt Nam bằng YOLOv8 và Faster R-CNN
 
 Dự án dùng YOLOv8s để phát hiện 7 nhóm biển báo trên bộ dữ liệu [ZA Traffic 2020](https://www.kaggle.com/datasets/phhasian0710/za-traffic-2020). Metadata ghi năm 2020, đơn vị đóng góp là Zalo.ai.
 
@@ -54,7 +54,7 @@ Sau khi tạo và kích hoạt môi trường Python, chạy `python run_all.py`
 ## 2. Tải mã nguồn và tạo môi trường Python
 
 ```powershell
-git clone https://github.com/Min98-10/yolov8-vs-faster-rcnn-vn-traffic.git vn-traffic-sign-detection
+git clone https://github.com/Min98-10/yolov8-vs-faster-rcnn.git vn-traffic-sign-detection
 cd vn-traffic-sign-detection
 python -m venv .venv
 ```

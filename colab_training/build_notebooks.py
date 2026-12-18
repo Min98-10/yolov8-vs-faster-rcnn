@@ -13,7 +13,7 @@ PACKAGE_ZIP = '/content/drive/MyDrive/vn_traffic/colab_training.zip'
 DATASET_SOURCE = '/content/vn_signs_split_v2_reviewed.zip'  # ZIP đã có trong /content
 DRIVE_OUTPUT = '/content/drive/MyDrive/vn_traffic/experiments'
 SOURCE_MODE = 'zip'  # 'zip' hoặc 'github'; GitHub dùng để tải source tham khảo
-GITHUB_URL = 'https://github.com/Min98-10/vn-traffic-sign-detection.git'
+GITHUB_URL = 'https://github.com/Min98-10/yolov8-vs-faster-rcnn.git'
 '''),code('''from pathlib import Path
 import zipfile, subprocess, sys
 package_zip=Path(PACKAGE_ZIP)
