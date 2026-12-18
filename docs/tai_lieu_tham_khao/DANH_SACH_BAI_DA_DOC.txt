@@ -1,6 +1,6 @@
 ﻿TÀI LIỆU THAM KHẢO NHÓM ĐÃ ĐỌC
 
-Theo xác nhận của nhóm, ba bài sau đã được đọc để phục vụ proposal và nghiên cứu đề tài. Nhóm cần thống nhất nội dung từng thành viên thực sự đã đọc và kiểm tra cách trích dẫn trước khi nộp.
+Theo xác nhận của nhóm, bốn bài sau đã được đọc để phục vụ proposal và nghiên cứu đề tài.
 
 1. Joseph Redmon, Santosh Divvala, Ross Girshick, Ali Farhadi. You Only Look Once: Unified, Real-Time Object Detection. arXiv:1506.02640, 2015; phiên bản trên arXiv cập nhật năm 2016.
    Nội dung: cách tiếp cận phát hiện đối tượng một giai đoạn.
@@ -17,6 +17,11 @@ Theo xác nhận của nhóm, ba bài sau đã được đọc để phục vụ
    Nội dung: phương pháp cắt ảnh SAHI cho phát hiện đối tượng nhỏ; liên quan đến hướng mở rộng tiling.
    Trang bài báo: https://arxiv.org/abs/2202.06934
    PDF: https://arxiv.org/pdf/2202.06934
+
+4. Tsung-Yi Lin, Priya Goyal, Ross Girshick, Kaiming He, Piotr Dollár. Focal Loss for Dense Object Detection. arXiv:1708.02002, 2017.
+   Nội dung: hàm mất mát giảm trọng số của mẫu dễ để mô hình tập trung vào mẫu khó, xử lý mất cân bằng giữa nền và vật thể; liên quan đến hướng phát triển về mất cân bằng lớp.
+   Trang bài báo: https://arxiv.org/abs/1708.02002
+   PDF: https://arxiv.org/pdf/1708.02002
 
 File references.bib chứa trích dẫn theo bản arXiv. Kiểm tra và chỉnh thông tin ấn bản hội nghị/tạp chí nếu nhóm sử dụng phiên bản công bố khác. YOLOv8/Ultralytics và torchvision cũng cần được trích dẫn đúng phiên bản phần mềm đã dùng.
 
